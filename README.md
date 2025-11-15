@@ -47,6 +47,74 @@ Marketplace de imóveis full-stack desenvolvido com as melhores tecnologias do m
 - Componentes reutilizáveis
 - Experiência otimizada para todos os dispositivos
 
+## 🎯 Novos Recursos (v2.0)
+
+### ❤️ Sistema de Favoritos
+- Salvar imóveis favoritos
+- Lista personalizada
+- Sincronização em tempo real
+- Notificações de mudanças
+
+### 📅 Agendamento de Visitas
+- Agendar visitas online
+- Calendário de disponibilidade
+- Confirmação automática
+- Lembretes e notificações
+- Gerenciamento de horários
+
+### ⭐ Sistema de Avaliações
+- Avaliar imóveis visitados
+- Sistema de 5 estrelas
+- Comentários detalhados
+- Média de avaliações
+- Reviews verificados
+
+### 💰 Sistema de Propostas
+- Fazer ofertas personalizadas
+- Negociação de preços
+- Contrapropostas
+- Histórico de negociações
+- Status em tempo real
+
+### 📨 Chat/Mensagens
+- Chat direto com proprietários
+- Histórico de conversas
+- Status de leitura
+- Notificações de mensagens
+- Contexto do imóvel
+
+### 🔔 Alertas e Notificações
+- Alertas personalizados
+- Filtros salvos
+- Notificações push
+- Email digest
+- Novos imóveis automaticamente
+
+### 🔄 Comparação de Imóveis
+- Comparar até 4 imóveis
+- Tabela lado a lado
+- Gráficos comparativos
+- Exportar PDF
+
+### 📊 Dashboard Analytics
+- Visualizações do imóvel
+- Leads gerados
+- Taxa de conversão
+- Gráficos de performance
+- Métricas detalhadas
+
+### 📱 Compartilhamento Social
+- WhatsApp, Facebook, Twitter
+- Link compartilhável
+- QR Code
+- Tracking de shares
+
+### ✅ Verificação de Identidade
+- Verificação de CPF/CNPJ
+- Upload de documentos
+- Selo de verificado
+- Maior confiança
+
 ## 🚀 Stack Tecnológica
 
 ### Backend

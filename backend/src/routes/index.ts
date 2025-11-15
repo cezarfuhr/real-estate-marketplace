@@ -2,6 +2,8 @@ import { Router } from 'express';
 import authRoutes from './authRoutes';
 import propertyRoutes from './propertyRoutes';
 import imageRoutes from './imageRoutes';
+import favoriteRoutes from './favoriteRoutes';
+import visitRoutes from './visitRoutes';
 
 const router = Router();
 
@@ -18,5 +20,7 @@ router.get('/health', (req, res) => {
 router.use('/auth', authRoutes);
 router.use('/properties', propertyRoutes);
 router.use('/images', imageRoutes);
+router.use('/favorites', favoriteRoutes);
+router.use('/visits', visitRoutes);
 
 export default router;
